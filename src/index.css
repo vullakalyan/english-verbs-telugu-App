@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700;800;900&family=Noto+Sans+Telugu:wght@400;600;700&family=Geist+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+@custom-variant dark (&:where(.dark, .dark *));
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-telugu: "Noto Sans Telugu", sans-serif;
+  --font-mono: "Geist Mono", monospace;
+  --color-brand-600: #4f46e5;
+  --color-accent-500: #06b6d4;
+  --color-success-500: #10b981;
+  --color-warning-500: #f59e0b;
+  --color-danger-500: #ef4444;
+}
+/* Custom glow effect and fine-grain details */
+.glow-brand {
+  box-shadow: 0 4px 20px -2px rgba(79, 70, 229, 0.2);
+}
+.glow-accent {
+  box-shadow: 0 4px 20px -2px rgba(6, 182, 212, 0.2);
+}
+.text-gradient {
+  background: linear-gradient(135deg, #4f46e5, #06b6d4, #db2777);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}

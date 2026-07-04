@@ -1,0 +1,8 @@
+{
+  "name": "Copy of TelEnglish - English Through Telugu",
+  "description": "A world-class English learning platform featuring 500 B2 English verbs with Telugu meanings, interactive quizzes, study flashcards, gamified streaks, and an AI-powered image generator/editor to visually build vocabulary.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
